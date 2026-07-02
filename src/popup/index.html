@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YtVoidMode</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  
+  <div class="header">
+    <div class="brand">
+      <img src="../../assets/untrapped.png" alt="Untrapped Logo">
+      <h1>YtVoidMode</h1>
+    </div>
+    <div class="status">
+      <div class="status-dot"></div>
+      Active
+    </div>
+  </div>
+
+  <div class="glass-panel">
+    <div class="section-label">Home Page</div>
+    
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Hide Home Feed</div>
+        <div class="row-subtitle">Removes all videos from the home page</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="homeFeed">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Hide Shorts Tab</div>
+        <div class="row-subtitle">Removes shorts from sidebar and feeds</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="shorts">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Hide Ads</div>
+        <div class="row-subtitle">Removes sponsored banners and feed ads</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="ad">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+
+  <div class="glass-panel">
+    <div class="section-label">Video Page</div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Hide Recommended Videos</div>
+        <div class="row-subtitle">Removes the right-side video suggestions</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="recommendedVideos">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Hide Comments</div>
+        <div class="row-subtitle">Hides the entire comment section</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="commentSection">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Hide Live Chat</div>
+        <div class="row-subtitle">Removes live stream chat boxes</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="liveChat">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title highlight-title">Block Video Ads</div>
+        <div class="row-subtitle">Auto-skips and mutes video advertisements</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="blockVideoAds">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+
+  <div class="glass-panel">
+    <div class="section-label">Advanced</div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Disable Autoplay</div>
+        <div class="row-subtitle">Prevents the next video from playing</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="disableAutoplay">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Hide End Screens</div>
+        <div class="row-subtitle">Removes recommendations at video end</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="hideEndScreen">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Hide Trending</div>
+        <div class="row-subtitle">Removes trending link from sidebar</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="hideTrending">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="row">
+      <div class="row-content">
+        <div class="row-title">Hide Explore</div>
+        <div class="row-subtitle">Removes explore link from sidebar</div>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="hideExplore">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+
+  <script src="../shared/config.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

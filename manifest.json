@@ -1,0 +1,48 @@
+{
+    "manifest_version": 3,
+    "name": "YT VoidMode : Distraction-Free Youtube",
+    "description": "A Chrome extension that removes distractions from YouTube, allowing you to focus on the content you want to watch.",
+    "version": "1.0.0",
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "https://*.youtube.com/*"
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "assets/untrapped.png",
+                "assets/untrapped.svg"
+            ],
+            "matches": [
+                "https://*.youtube.com/*"
+            ]
+        }
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://*.youtube.com/*"
+            ],
+            "js": [
+                "src/shared/config.js",
+                "src/content/index.js"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+    "background": {
+        "service_worker": "src/background/service-worker.js"
+    },
+    "action": {
+        "default_icon": "assets/untrapped.png",
+        "default_popup": "src/popup/index.html",
+        "default_title": "Untrapped Settings"
+    },
+    "icons": {
+        "16": "assets/untrapped.png",
+        "48": "assets/untrapped.png",
+        "128": "assets/untrapped.png"
+    }
+}
